@@ -1,0 +1,37 @@
+[
+  {
+    "filename": "library_hours.txt",
+    "source_id": "LIB-001",
+    "publication_date": "2026-08-01",
+    "allowed_audience": "all students and staff",
+    "extraction_status": "text file read successfully"
+  },
+  {
+    "filename": "book_borrowing.txt",
+    "source_id": "LIB-002",
+    "publication_date": "2026-08-05",
+    "allowed_audience": "all students",
+    "extraction_status": "text file read successfully"
+  },
+  {
+    "filename": "exam_registration.txt",
+    "source_id": "EXAM-001",
+    "publication_date": "2026-09-10",
+    "allowed_audience": "enrolled students",
+    "extraction_status": "text file read successfully"
+  },
+  {
+    "filename": "exam_rules.txt",
+    "source_id": "EXAM-002",
+    "publication_date": "2026-09-12",
+    "allowed_audience": "enrolled students and invigilators",
+    "extraction_status": "text file read successfully"
+  },
+  {
+    "filename": "fictional_student_handbook.pdf",
+    "source_id": "HANDBOOK-001",
+    "publication_date": "2026-09-01",
+    "allowed_audience": "enrolled students",
+    "extraction_status": "two pages extracted; visually checked against authored source text"
+  }
+]

@@ -1,0 +1,21 @@
+test_id,test_case,actual_result,observed_output
+T01,R01 leave answer grounded in handbook,PASS,"Handbook-grounded answer:
+
+For illness lasting more than two consecutive teaching days, submit a note to the student support office.
+
+Retrieved source: HANDBOOK-001
+Relevance score"
+T02,R02 general leave answer has no fabricated handbook citation,PASS,General answer: Leave approval and documentation requirements depend on the institution. Check the official student handbook or contact the student support office.
+T03,R03 library hours retrieval,PASS,"[{'score': 1.8146, 'chunk_id': 'C001', 'source_id': 'LIB-001', 'page': 1, 'text': 'The library is open Monday through Friday from 8 AM to 8 PM. Saturday hours are 9 AM to 1 PM.'}, "
+T04,R04 exam registration retrieval,PASS,"[{'score': 2.8156, 'source_id': 'TEST-EXAM', 'text': 'Exam registration uses the student portal.'}, {'score': 1.753, 'chunk_id': 'C002', 'source_id': 'EXAM-001', 'page': 1, 'text':"
+T05,R05 empty query returns no retrieval,PASS,[]
+T06,R06 empty query safe fallback,PASS,I could not find supporting information because the query is empty.
+T07,R07 PDF two-page extraction,PASS,"--- PAGE 1 ---
+Fictional Student Handbook
+Source ID: HANDBOOK-001 | Publication date: 2026-09-01
+Audience: enrolled students
+Leave and absence policy
+Students who cannot attend a s"
+T08,R08 chunking has 40 words and 10 overlap,PASS,"{'total_words': 100, 'window_size': 40, 'overlap': 10, 'windows': [{'start_offset': 0, 'end_offset': 40, 'word_count': 40, 'text': 'word1 word2 word3 word4 word5 word6 word7 word8 "
+T09,R09 vector record metadata,PASS,"[{'chunk_id': 'C001', 'source_id': 'LIB-001', 'page': 1, 'text': 'The library is open Monday through Friday from 8 AM to 8 PM. Saturday hours are 9 AM to 1 PM.'}, {'chunk_id': 'C00"
+T10,R10 query returns inspectable source record,PASS,"[{'score': 1.7788, 'chunk_id': 'C001', 'source_id': 'LIB-001', 'page': 1, 'text': 'The library is open Monday through Friday from 8 AM to 8 PM. Saturday hours are 9 AM to 1 PM.'}, "
